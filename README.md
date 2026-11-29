@@ -1,4 +1,4 @@
-# Vignesh Hariharan | Analytics Engineer / BI Developer | Snowflake · dbt · Python · Tableau
+# Vignesh Hariharan | Data and Analytics | SQL · Python · Snowflake · dbt · Tableau
 
 <div align="center">
   
@@ -10,43 +10,43 @@
 
 ## 👋 About Me
 
-Analytics engineer with **3+ years** building production data pipelines on Snowflake, and **8+ years** in data-intensive roles. Currently at **Instacart** (Toronto), working with Solution Architecture and platform engineering on enterprise integrations (GCP, Firebase, AWS). Previously at **StackAdapt**, Snowflake pipelines and reporting. Earlier at **Amazon**, catalog operations, quality analytics, and Python automation.
+Data and analytics professional with **8+ years** in data-intensive roles, including **3+ years** building reporting and data products on Snowflake. Currently at **Instacart** (Toronto), supporting retailer platform launches with Solution Architecture and Engineering. Previously at **StackAdapt**, commercial analytics and reporting for Revenue and Account teams. Earlier at **Amazon**, catalog operations, quality analytics, and automation.
 
 **What I do:**
-- 🔧 Built and operated 80+ production ELT pipelines at StackAdapt across Snowflake, Redshift, and MySQL
-- 📊 Snowflake modelling and dbt on portfolio projects; production ELT at StackAdapt was Python
-- 🤖 Automate reporting and alerting workflows that replace manual processes
+- 🔧 Automated about 80 recurring manual reporting runs a week at StackAdapt with Kestra on AWS, across Snowflake, Redshift, and MySQL
+- 📊 Define metrics and build reporting for Revenue, Account, and operations teams
+- 🤖 Build dbt models (staging → intermediate → marts) with tests and CI, plus data-quality checks and source reconciliation in reporting pipelines
 - 📈 Design self-service analytics tools used by cross-functional teams
 
-> Portfolio projects use public datasets (Kaggle) and synthetic data due to confidentiality. Production-scale work is reflected in the experience section above.
+> Portfolio projects use public and synthetic datasets; nothing comes from an employer. Production work is described in the experience section above.
 
 ---
 
 ## 💼 Recent Experience
 
-**Business Analyst III, Solution Delivery** @ Instacart
+**Business Analyst, Solution Delivery** @ Instacart
 
-- Deploying and configuring enterprise white-label e-commerce platforms across GCP, Firebase, and AWS
-- Implementing SSO identity provider integrations and validating end-to-end auth flows
-- Collaborating with Solution Architecture and platform engineering teams on cross-system deployment coordination
+- Supported seven Storefront Pro retailer launches and about 20 web, iOS, and Android environment setups
+- Translated retailer requirements into SQL checks, UAT, defect triage, and go-live readiness
+- Validate catalog, configuration, and retail-media reporting inputs across partner environments with Architecture and Engineering
 
 **Data Architecture Analyst** @ StackAdapt
 
-- Designed and operated production ELT pipelines on Snowflake, integrating APIs, databases, and event streams
-- Architected end-to-end operational analytics platforms (API → Snowflake → Tableau/ThoughtSpot)
-- Built advanced analytical data models including user/device journeys, audience overlap, and reach/frequency calculations
+- Built 10+ reporting products (REST APIs → Snowflake → Tableau/ThoughtSpot), including SLA and time-in-status reporting
+- Modeled reusable datasets across Snowflake, Redshift, and MySQL for attribution, reach/frequency, cohort, and geo analysis
+- Added schema, freshness, and anomaly checks with source-platform reconciliation, including a hard stop when spend differed by more than 3%
 
 **Analyst, Programmatic Media** @ StackAdapt
 
-- Built automated reporting pipelines and analytical data models for internal and external stakeholders
-- Developed a Python-based GUI tool enabling self-service data extraction for non-technical users
+- Delivered pre- and post-campaign reviews for 40+ enterprise brands; supported 10+ RFPs that contributed to six client wins
+- Developed a Python-based GUI tool for self-service data extraction, used by 35+ colleagues and cutting data pulls from days to hours
 - Designed standardized dashboard frameworks in Tableau and ThoughtSpot
 
-**Senior Catalog Specialist** @ Amazon
+**Catalog Analyst → Senior Catalog Analyst** @ Amazon
 
-- Built Python automation for product categorization using keyword matching and business rules; classified 40,000+ products and freed 7 FTE annually (official company metric)
-- Led quality audits for 35 FTEs; generated monthly scorecards and defect reporting across 10 product lines
-- Trained 32 team members; recognized with "First Among Equals" and "Einstein Award"
+- Built Python automation for product categorization using keyword matching and business rules; classified 40,000+ products and freed about 7 FTE a year
+- Led quality audits and monthly scorecards for 35 associates and 5 leads; root-cause work led to an upstream fix across 271 product types, saving about 4 FTE a year
+- Redesigned daily work allocation for a 21.8% throughput lift; trained 32 team members; recognized with "First Among Equals" and "Einstein Award"
 
 ---
 
@@ -57,15 +57,15 @@ Analytics engineer with **3+ years** building production data pipelines on Snowf
 
 Request-driven reporting pipeline for Salesforce opportunity data. Tagging an Asana
 task queues a run; a 6-hourly Kestra poller picks it up. Batched API extraction into
-a Snowflake star schema, SQL-derived funnel and forecast metrics, chart generation,
-and delivery to Slack and Asana. Parameterized subflows, failure handling, and CI.
+Snowflake, dbt models for pipeline metrics, chart generation, and delivery to Slack
+and Asana. Parameterized subflows, failure handling, and CI.
 
-`Kestra` `Python` `Salesforce` `Snowflake` `SQL` `Slack` `Asana` `REST API`
+`Kestra` `Python` `Salesforce` `Snowflake` `dbt` `SQL` `Slack` `Asana` `REST API`
 
 ### 2️⃣ [Multi-Touch Attribution Analytics](https://github.com/Vignesh-Hariharan/multi-touch-attribution)
 <img align="right" width="100" src="https://cdn-icons-png.flaticon.com/512/1632/1632670.png"/>
 
-End-to-end attribution pipeline comparing four models (first-touch, last-touch, linear, position-based) across marketing channels. Built on synthetic GA4-schema event data and programmatic ad impressions.
+The same 277 synthetic purchases scored under four attribution models (first-touch, last-touch, linear, position-based). Paid media gets anywhere from $0 to $20.6K of $38.5K depending on the rule. Built on synthetic GA4-schema events and programmatic ad impressions; CI checks a DuckDB rebuild against the Snowflake exports.
 
 **[View Dashboard on Tableau Public](https://public.tableau.com/views/Multi-TouchAttributionAnalysis/Multi-TouchAttributionAnalysis?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)**
 
@@ -77,9 +77,9 @@ End-to-end attribution pipeline comparing four models (first-touch, last-touch, 
 ### 3️⃣ [Fraud Detection Data Pipeline](https://github.com/Vignesh-Hariharan/fraud-detection-pipeline)
 <img align="right" width="100" src="https://cdn-icons-png.flaticon.com/512/2058/2058768.png"/>
 
-dbt + Snowflake Cortex on Sparkov transactions. Three leakage bugs (full-dataset aggregates, a label-derived merchant rate, ID columns); V2 rebuilds those features point-in-time.
+dbt + Snowflake Cortex on Sparkov transactions. A review of the first model found features computed over the full dataset, including one derived from the label. V2 rebuilds them from prior transactions only and measures the difference on about 1M rows.
 
-`Snowflake` `dbt` `Python` `SQL` `ML Operations`
+`Snowflake` `dbt` `Python` `SQL` `Machine Learning`
 
 
 ---
@@ -89,12 +89,12 @@ dbt + Snowflake Cortex on Sparkov transactions. Three leakage bugs (full-dataset
 ### Core Skills
 ```python
 primary_stack = {
-    "Data_Warehouse": ["Snowflake", "BigQuery", "Redshift"],
-    "Transformation": ["dbt", "SQL", "Python"],
-    "Orchestration": ["Kestra", "Nomad"],
-    "Visualization": ["Tableau", "ThoughtSpot", "Power BI"],
-    "Languages": ["SQL", "Python", "R"],
-    "ML_&_Automation": ["Snowflake Cortex", "Kestra", "Pipeline automation"]
+    "Data_Warehouse": ["Snowflake", "Redshift", "MySQL"],
+    "Transformation": ["SQL", "Python", "dbt"],
+    "Orchestration": ["Kestra"],
+    "Visualization": ["Tableau", "ThoughtSpot"],
+    "Languages": ["SQL", "Python"],
+    "ML_&_Automation": ["Snowflake Cortex", "scikit-learn", "Python automation"]
 }
 ```
 
