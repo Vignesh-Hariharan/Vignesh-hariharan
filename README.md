@@ -7,7 +7,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-0c0d10?style=for-the-badge&logo=githubpages&logoColor=c8f560)](https://vignesh-hariharan.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/h-vignesh/)
 [![Tableau](https://img.shields.io/badge/Tableau_Public-E97627?style=for-the-badge&logo=tableau&logoColor=white)](https://public.tableau.com/views/Multi-TouchAttributionAnalysis/Multi-TouchAttributionAnalysis)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vigneshhariharan1992@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vignesh.h.haran@gmail.com)
 
 </div>
 
@@ -102,7 +102,7 @@ vignesh = {
 
 [![Portfolio](https://img.shields.io/badge/vignesh--hariharan.github.io-0c0d10?style=for-the-badge&logo=githubpages&logoColor=c8f560)](https://vignesh-hariharan.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/h-vignesh/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vigneshhariharan1992@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vignesh.h.haran@gmail.com)
 
 </div>
 
