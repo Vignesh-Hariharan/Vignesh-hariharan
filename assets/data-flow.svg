@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="270" viewBox="0 0 960 270" role="img" aria-label="How my pipelines run: sources, ingest with Python and Kestra, Snowflake, dbt models, then Tableau and Slack">
+  <defs>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.2" fill="#1c1f25"/></pattern>
+  </defs>
+  <style>
+    .sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+    .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    .step{font-size:11px;font-weight:700;fill:#c8f560;letter-spacing:.08em}
+    .ttl{font-size:17px;font-weight:800;fill:#f2f3ee}
+    .sub{font-size:11.2px;fill:#9aa0a8}
+    .wire{stroke:#c8f560;stroke-width:2;stroke-dasharray:4 6;animation:flow 1s linear infinite}
+    @keyframes flow{to{stroke-dashoffset:-20}}
+  </style>
+  <rect width="960" height="270" rx="16" fill="#0c0d10"/>
+  <rect width="960" height="270" rx="16" fill="url(#dots)"/>
+  <rect x=".5" y=".5" width="959" height="269" rx="15.5" fill="none" stroke="#23262d"/>
+  <text x="32" y="38" class="mono" font-size="13" fill="#6b7079">// data_flow</text>
+
+  <!-- wires -->
+  <g>
+    <line class="wire" x1="168" y1="140" x2="222" y2="140"/>
+    <line class="wire" x1="358" y1="140" x2="412" y2="140"/>
+    <line class="wire" x1="548" y1="140" x2="602" y2="140"/>
+    <line class="wire" x1="738" y1="140" x2="792" y2="140"/>
+  </g>
+
+  <!-- packets travelling stage to stage -->
+  <circle r="5" cy="140" fill="#c8f560">
+    <animate attributeName="cx" dur="5s" repeatCount="indefinite" values="168;222;222;358;412;412;548;602;602;738;792;792" keyTimes="0;.08;.2;.2;.28;.4;.4;.48;.6;.6;.68;1" calcMode="linear"/>
+    <animate attributeName="opacity" dur="5s" repeatCount="indefinite" values="1;1;0;1;1;0;1;1;0;1;1;0;0" keyTimes="0;.08;.081;.2;.28;.281;.4;.48;.481;.6;.68;.681;1"/>
+  </circle>
+
+  <!-- nodes -->
+  <g class="sans">
+    <rect x="32" y="80" width="136" height="120" rx="12" fill="#14161b" stroke="#2a2e36" stroke-width="1.5">
+      <animate attributeName="stroke" values="#c8f560;#2a2e36;#2a2e36" keyTimes="0;.12;1" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="48" y="106" class="mono step">01 SOURCES</text>
+    <text x="48" y="134" class="ttl">APIs &amp; apps</text>
+    <text x="48" y="158" class="mono sub">Salesforce · GA4</text>
+    <text x="48" y="177" class="mono sub">Asana · ad logs</text>
+
+    <rect x="222" y="80" width="136" height="120" rx="12" fill="#14161b" stroke="#2a2e36" stroke-width="1.5">
+      <animate attributeName="stroke" values="#2a2e36;#2a2e36;#c8f560;#2a2e36;#2a2e36" keyTimes="0;.08;.12;.24;1" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="238" y="106" class="mono step">02 INGEST</text>
+    <text x="238" y="134" class="ttl">Python</text>
+    <text x="238" y="158" class="mono sub">Kestra flows</text>
+    <text x="238" y="177" class="mono sub">batched pulls</text>
+
+    <rect x="412" y="80" width="136" height="120" rx="12" fill="#14161b" stroke="#2a2e36" stroke-width="1.5">
+      <animate attributeName="stroke" values="#2a2e36;#2a2e36;#c8f560;#2a2e36;#2a2e36" keyTimes="0;.28;.32;.44;1" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="428" y="106" class="mono step">03 WAREHOUSE</text>
+    <text x="428" y="134" class="ttl">Snowflake</text>
+    <text x="428" y="158" class="mono sub">raw → typed</text>
+    <text x="428" y="177" class="mono sub">Redshift · MySQL</text>
+
+    <rect x="602" y="80" width="136" height="120" rx="12" fill="#14161b" stroke="#2a2e36" stroke-width="1.5">
+      <animate attributeName="stroke" values="#2a2e36;#2a2e36;#c8f560;#2a2e36;#2a2e36" keyTimes="0;.48;.52;.64;1" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="618" y="106" class="mono step">04 MODEL</text>
+    <text x="618" y="134" class="ttl">dbt + SQL</text>
+    <text x="618" y="158" class="mono sub">staging → marts</text>
+    <text x="618" y="177" class="mono sub">tests in CI</text>
+
+    <rect x="792" y="80" width="136" height="120" rx="12" fill="#14161b" stroke="#2a2e36" stroke-width="1.5">
+      <animate attributeName="stroke" values="#2a2e36;#2a2e36;#c8f560;#c8f560;#2a2e36" keyTimes="0;.68;.72;.9;1" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="808" y="106" class="mono step">05 DELIVER</text>
+    <text x="808" y="134" class="ttl">Tableau</text>
+    <text x="808" y="158" class="mono sub">Slack · Asana</text>
+    <text x="808" y="177" class="mono sub">self-serve data</text>
+  </g>
+
+  <text x="32" y="240" class="mono" font-size="12" fill="#6b7079">checks at each step: row counts · freshness · dbt tests</text>
+</svg>
