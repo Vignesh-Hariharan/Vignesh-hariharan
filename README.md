@@ -3,14 +3,16 @@
 <div align="center">
   
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/h-vignesh/)
-[![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/vignesh.hariharan4351/vizzes)
+[![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)](https://public.tableau.com/views/Multi-TouchAttributionAnalysis/Multi-TouchAttributionAnalysis)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Vignesh-Hariharan)
 
 </div>
 
+**[Portfolio — experience, case studies and résumé](https://vignesh-hariharan.github.io/)**
+
 ## 👋 About Me
 
-Data and analytics professional with **8+ years** in data-intensive roles, including **3+ years** building reporting and data products on Snowflake. Currently at **Instacart** (Toronto), supporting retailer platform launches with Solution Architecture and Engineering. Previously at **StackAdapt**, commercial analytics and reporting for Revenue and Account teams. Earlier at **Amazon**, catalog operations, quality analytics, and automation.
+Data and analytics professional with **8+ years** in data-intensive roles, including **3+ years** building reporting and data products on Snowflake. Currently on an **Instacart** client assignment through Apex Systems (Toronto), supporting retailer platform launches with Solution Architecture and Engineering. Previously at **StackAdapt**, commercial analytics and reporting for Revenue and Account teams. Earlier at **Amazon**, catalog operations, quality analytics, and automation.
 
 **What I do:**
 - 🔧 Automated about 80 recurring manual reporting runs a week at StackAdapt with Kestra on AWS, across Snowflake, Redshift, and MySQL
@@ -24,7 +26,7 @@ Data and analytics professional with **8+ years** in data-intensive roles, inclu
 
 ## 💼 Recent Experience
 
-**Business Analyst, Solution Delivery** @ Instacart
+**Business Analyst, Solution Delivery** @ Instacart (client assignment through Apex Systems)
 
 - Supported seven Storefront Pro retailer launches and about 20 web, iOS, and Android environment setups
 - Translated retailer requirements into SQL checks, UAT, defect triage, and go-live readiness
@@ -34,9 +36,9 @@ Data and analytics professional with **8+ years** in data-intensive roles, inclu
 
 - Built 10+ reporting products (REST APIs → Snowflake → Tableau/ThoughtSpot), including SLA and time-in-status reporting
 - Modeled reusable datasets across Snowflake, Redshift, and MySQL for attribution, reach/frequency, cohort, and geo analysis
-- Added schema, freshness, and anomaly checks with source-platform reconciliation, including a hard stop when spend differed by more than 3%
+- Added schema, freshness, and anomaly checks with source-platform reconciliation
 
-**Analyst, Programmatic Media** @ StackAdapt
+**Programmatic Media Analyst** @ StackAdapt
 
 - Delivered pre- and post-campaign reviews for 40+ enterprise brands; supported 10+ RFPs that contributed to six client wins
 - Developed a Python-based GUI tool for self-service data extraction, used by 35+ colleagues and cutting data pulls from days to hours
@@ -121,7 +123,7 @@ primary_stack = {
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vigneshhariharan1992@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/h-vignesh/)
-[![Tableau](https://img.shields.io/badge/Tableau_Public-E97627?style=for-the-badge&logo=tableau&logoColor=white)](https://public.tableau.com/app/profile/vignesh.hariharan4351/vizzes)
+[![Tableau](https://img.shields.io/badge/Tableau_Public-E97627?style=for-the-badge&logo=tableau&logoColor=white)](https://public.tableau.com/views/Multi-TouchAttributionAnalysis/Multi-TouchAttributionAnalysis)
 
 </div>
 
