@@ -17,7 +17,7 @@ I like taking messy data from APIs and warehouses, modeling it properly, and tur
 
 <img src="assets/journey.svg" width="100%" alt="Career: Amazon, then StackAdapt, now Instacart"/>
 
-### ⚙️ How my pipelines run
+### ⚙️ How my project pipelines run
 
 <img src="assets/data-flow.svg" width="100%" alt="Sources, then Python and Kestra, Snowflake, dbt, and finally Tableau and Slack"/>
 
