@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0c0d10,55:1d2a0a,100:5c9a00&height=190&section=header&text=Vignesh%20Hariharan&fontColor=f2f3ee&fontSize=48&fontAlignY=36&desc=Data%20and%20Analytics%20%C2%B7%20Toronto%20%F0%9F%87%A8%F0%9F%87%A6&descAlignY=58&descSize=17&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0c0d10,55:1d2a0a,100:5c9a00&height=190&section=header&text=Vignesh%20Hariharan&fontColor=f2f3ee&fontSize=48&fontAlignY=36&desc=Data%20and%20Analytics%20Solutions%20%C2%B7%20Toronto%20%F0%9F%87%A8%F0%9F%87%A6&descAlignY=58&descSize=17&animation=fadeIn" width="100%"/>
 
 <div align="center">
 
@@ -75,17 +75,24 @@ Snowflake Cortex ML with Slack alerts, and what changed once features could only
 ### 🧰 Toolbox
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=py,mysql,aws,git,github,vscode&perline=6" alt="Python, SQL, AWS, Git, GitHub, VS Code"/>
+<a href="https://www.python.org/" title="Python"><img src="https://skillicons.dev/icons?i=py" height="44" alt="Python"/></a>
+<a href="https://www.mysql.com/" title="MySQL"><img src="https://skillicons.dev/icons?i=mysql" height="44" alt="MySQL"/></a>
+<a href="https://aws.amazon.com/" title="AWS"><img src="https://skillicons.dev/icons?i=aws" height="44" alt="AWS"/></a>
+<a href="https://git-scm.com/" title="Git"><img src="https://skillicons.dev/icons?i=git" height="44" alt="Git"/></a>
+<a href="https://github.com/" title="GitHub"><img src="https://skillicons.dev/icons?i=github" height="44" alt="GitHub"/></a>
+<a href="https://code.visualstudio.com/" title="VS Code"><img src="https://skillicons.dev/icons?i=vscode" height="44" alt="VS Code"/></a>
 </p>
 
-![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
-![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
-![Kestra](https://img.shields.io/badge/Kestra-6C2BD9?style=flat-square)
-![Redshift](https://img.shields.io/badge/Redshift-8C4FFF?style=flat-square&logo=amazonredshift&logoColor=white)
-![ThoughtSpot](https://img.shields.io/badge/ThoughtSpot-1D1F2B?style=flat-square)
-![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white)
+[![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)](https://www.snowflake.com/)
+[![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)](https://www.getdbt.com/)
+[![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)](https://www.tableau.com/)
+[![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)](https://duckdb.org/)
+[![Kestra](https://img.shields.io/badge/Kestra-6C2BD9?style=flat-square)](https://kestra.io/)
+[![Redshift](https://img.shields.io/badge/Redshift-8C4FFF?style=flat-square&logo=amazonredshift&logoColor=white)](https://aws.amazon.com/redshift/)
+[![ThoughtSpot](https://img.shields.io/badge/ThoughtSpot-1D1F2B?style=flat-square)](https://www.thoughtspot.com/)
+[![Datadog](https://img.shields.io/badge/Datadog-632CA6?style=flat-square&logo=datadog&logoColor=white)](https://www.datadoghq.com/)
+
+<sub>Every icon links to the tool it names.</sub>
 
 ```python
 vignesh = {
