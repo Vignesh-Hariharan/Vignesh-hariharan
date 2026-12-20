@@ -56,7 +56,9 @@ Snowflake Cortex ML with Slack alerts, and what changed once features could only
 </tr>
 </table>
 
-Smaller things I have tried: [TTC subway delays](https://github.com/Vignesh-Hariharan/ttc-service-reliability) · [RFM segmentation](https://github.com/Vignesh-Hariharan/online-retail-customer-segmentation) · [Reddit sentiment](https://github.com/Vignesh-Hariharan/Real-Time-Sentiment-Analysis) · [Stock price LSTM](https://github.com/Vignesh-Hariharan/stock-market-analysis) · [NeuroBridge prototype](https://github.com/Vignesh-Hariharan/neuro-bridge-adventures)
+More analytics work: [TTC subway delays](https://github.com/Vignesh-Hariharan/ttc-service-reliability) · [Online retail RFM segmentation](https://github.com/Vignesh-Hariharan/online-retail-customer-segmentation)
+
+Earlier experiments (2024–2025): [Reddit sentiment analyzer](https://github.com/Vignesh-Hariharan/reddit-sentiment-analyzer) · [Stock price LSTM](https://github.com/Vignesh-Hariharan/stock-market-analysis) · [NeuroBridge prototype](https://github.com/Vignesh-Hariharan/neuro-bridge-adventures)
 
 <details>
 <summary><b>Architecture diagrams</b></summary>
@@ -72,15 +74,8 @@ Smaller things I have tried: [TTC subway delays](https://github.com/Vignesh-Hari
 
 ### Toolbox
 
-<p align="left">
-<a href="https://www.python.org/" title="Python"><img src="https://skillicons.dev/icons?i=py" height="44" alt="Python"/></a>
-<a href="https://www.mysql.com/" title="MySQL"><img src="https://skillicons.dev/icons?i=mysql" height="44" alt="MySQL"/></a>
-<a href="https://aws.amazon.com/" title="AWS"><img src="https://skillicons.dev/icons?i=aws" height="44" alt="AWS"/></a>
-<a href="https://git-scm.com/" title="Git"><img src="https://skillicons.dev/icons?i=git" height="44" alt="Git"/></a>
-<a href="https://github.com/" title="GitHub"><img src="https://skillicons.dev/icons?i=github" height="44" alt="GitHub"/></a>
-<a href="https://code.visualstudio.com/" title="VS Code"><img src="https://skillicons.dev/icons?i=vscode" height="44" alt="VS Code"/></a>
-</p>
+<img src="assets/toolbox.svg" width="100%" alt="SQL, Python, Snowflake, dbt, Tableau, DuckDB, Kestra and AWS"/>
 
-Also: [Snowflake](https://www.snowflake.com/) · [dbt](https://www.getdbt.com/) · [Tableau](https://www.tableau.com/) · [DuckDB](https://duckdb.org/) · [Kestra](https://kestra.io/) · [Redshift](https://aws.amazon.com/redshift/) · [ThoughtSpot](https://www.thoughtspot.com/) · [Datadog](https://www.datadoghq.com/)
+Also: [Redshift](https://aws.amazon.com/redshift/) · [MySQL](https://www.mysql.com/) · [ThoughtSpot](https://www.thoughtspot.com/) · [Datadog](https://www.datadoghq.com/) · [Git](https://git-scm.com/)
 
 Open to permanent senior analytics and BI roles across Canada. The quickest way to reach me is [email](mailto:vignesh.h.haran@gmail.com) or [LinkedIn](https://www.linkedin.com/in/h-vignesh/).
