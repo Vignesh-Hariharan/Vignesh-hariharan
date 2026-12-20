@@ -88,8 +88,22 @@ Earlier experiments (2024–2025): [Reddit sentiment analyzer](https://github.co
 
 ### Toolbox
 
-<img src="assets/toolbox.svg" width="100%" alt="SQL, Python, Snowflake, dbt, Tableau, Power BI, DuckDB and Kestra"/>
-
-Also: [AWS](https://aws.amazon.com/) · [Redshift](https://aws.amazon.com/redshift/) · [MySQL](https://www.mysql.com/) · [ThoughtSpot](https://www.thoughtspot.com/) · [Datadog](https://www.datadoghq.com/) · [Git](https://git-scm.com/)
+<p>
+<a href="https://github.com/Vignesh-Hariharan/multi-touch-attribution"><img src="assets/tools/sql.svg" width="152" height="52" alt="SQL"/></a>
+<a href="https://www.python.org/"><img src="assets/tools/python.svg" width="152" height="52" alt="Python"/></a>
+<a href="https://www.snowflake.com/"><img src="assets/tools/snowflake.svg" width="152" height="52" alt="Snowflake"/></a>
+<a href="https://www.getdbt.com/"><img src="assets/tools/dbt.svg" width="152" height="52" alt="dbt"/></a>
+<a href="https://www.tableau.com/"><img src="assets/tools/tableau.svg" width="152" height="52" alt="Tableau"/></a>
+<a href="https://www.microsoft.com/power-platform/products/power-bi"><img src="assets/tools/power-bi.svg" width="152" height="52" alt="Power BI"/></a>
+<a href="https://duckdb.org/"><img src="assets/tools/duckdb.svg" width="152" height="52" alt="DuckDB"/></a>
+<a href="https://kestra.io/"><img src="assets/tools/kestra.svg" width="152" height="52" alt="Kestra"/></a>
+<a href="https://aws.amazon.com/"><img src="assets/tools/aws.svg" width="152" height="52" alt="AWS"/></a>
+<a href="https://aws.amazon.com/redshift/"><img src="assets/tools/redshift.svg" width="152" height="52" alt="Redshift"/></a>
+<a href="https://www.mysql.com/"><img src="assets/tools/mysql.svg" width="152" height="52" alt="MySQL"/></a>
+<a href="https://www.thoughtspot.com/"><img src="assets/tools/thoughtspot.svg" width="152" height="52" alt="ThoughtSpot"/></a>
+<a href="https://www.datadoghq.com/"><img src="assets/tools/datadog.svg" width="152" height="52" alt="Datadog"/></a>
+<a href="https://git-scm.com/"><img src="assets/tools/git.svg" width="152" height="52" alt="Git"/></a>
+<a href="https://github.com/Vignesh-Hariharan"><img src="assets/tools/github.svg" width="152" height="52" alt="GitHub"/></a>
+</p>
 
 Open to permanent senior analytics and BI roles across Canada. The quickest way to reach me is [email](mailto:vignesh.h.haran@gmail.com) or [LinkedIn](https://www.linkedin.com/in/h-vignesh/).
