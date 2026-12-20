@@ -15,13 +15,37 @@ I like taking messy data from APIs and warehouses, modeling it properly, and tur
 
 ### How my project pipelines run
 
-<img src="assets/data-flow.svg" width="100%" alt="Sources, then Python and Kestra, Snowflake, dbt, and finally Tableau and Slack"/>
+<img src="assets/data-flow.svg" width="100%" alt="Sources, then Python and Kestra, Snowflake, dbt, and finally Tableau, Power BI and Slack"/>
 
 ### Projects
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
+
+**[E-commerce marketplace](https://github.com/Vignesh-Hariharan/ecommerce-analytics-platform)**
+
+Where late orders lose their time, and what it does to reviews. Real marketplace data in a four-page Power BI report.
+
+`Power BI` `dbt` `DuckDB`
+
+</td>
+<td width="50%" valign="top">
+
+**[Multi-touch attribution](https://github.com/Vignesh-Hariharan/multi-touch-attribution)**
+
+Four attribution models, one set of purchases, and how much channel credit moves between them.
+
+`Tableau` `Snowflake` `dbt`
+
+</td>
+</tr>
+<tr>
+<td valign="top"><a href="https://github.com/Vignesh-Hariharan/ecommerce-analytics-platform"><img src="assets/commerce-report.webp" width="100%" alt="Power BI report on customers, delivery and reviews"/></a></td>
+<td valign="top"><a href="https://public.tableau.com/views/Multi-TouchAttributionAnalysis/Multi-TouchAttributionAnalysis"><img src="https://raw.githubusercontent.com/Vignesh-Hariharan/multi-touch-attribution/main/images/dashboard.jpg" width="100%" alt="Attribution dashboard on Tableau Public"/></a></td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 **[Salesforce pipeline](https://github.com/Vignesh-Hariharan/salesforce-analytics-pipeline)**
 
@@ -30,16 +54,7 @@ Tag an Asana task → Kestra pulls Salesforce into Snowflake, runs dbt, and post
 `Kestra` `Snowflake` `dbt`
 
 </td>
-<td width="33%" valign="top">
-
-**[Multi-touch attribution](https://github.com/Vignesh-Hariharan/multi-touch-attribution)**
-
-Four attribution models, one set of purchases, and how much channel credit moves between them.
-
-`Snowflake` `dbt` `Tableau`
-
-</td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 
 **[Fraud detection](https://github.com/Vignesh-Hariharan/fraud-detection-pipeline)**
 
@@ -51,7 +66,6 @@ Snowflake Cortex ML with Slack alerts, and what changed once features could only
 </tr>
 <tr>
 <td valign="top"><a href="https://github.com/Vignesh-Hariharan/salesforce-analytics-pipeline"><img src="https://raw.githubusercontent.com/Vignesh-Hariharan/salesforce-analytics-pipeline/main/docs/images/asana-task-creation.gif" width="100%" alt="Creating the Asana task that triggers the Salesforce pipeline"/></a></td>
-<td valign="top"><a href="https://public.tableau.com/views/Multi-TouchAttributionAnalysis/Multi-TouchAttributionAnalysis"><img src="https://raw.githubusercontent.com/Vignesh-Hariharan/multi-touch-attribution/main/images/dashboard.jpg" width="100%" alt="Attribution dashboard on Tableau Public"/></a></td>
 <td valign="top"><a href="https://github.com/Vignesh-Hariharan/fraud-detection-pipeline"><img src="https://raw.githubusercontent.com/Vignesh-Hariharan/fraud-detection-pipeline/main/docs/images/architecture.svg" width="100%" alt="Fraud pipeline architecture"/></a></td>
 </tr>
 </table>
@@ -74,8 +88,8 @@ Earlier experiments (2024–2025): [Reddit sentiment analyzer](https://github.co
 
 ### Toolbox
 
-<img src="assets/toolbox.svg" width="100%" alt="SQL, Python, Snowflake, dbt, Tableau, DuckDB, Kestra and AWS"/>
+<img src="assets/toolbox.svg" width="100%" alt="SQL, Python, Snowflake, dbt, Tableau, Power BI, DuckDB and Kestra"/>
 
-Also: [Redshift](https://aws.amazon.com/redshift/) · [MySQL](https://www.mysql.com/) · [ThoughtSpot](https://www.thoughtspot.com/) · [Datadog](https://www.datadoghq.com/) · [Git](https://git-scm.com/)
+Also: [AWS](https://aws.amazon.com/) · [Redshift](https://aws.amazon.com/redshift/) · [MySQL](https://www.mysql.com/) · [ThoughtSpot](https://www.thoughtspot.com/) · [Datadog](https://www.datadoghq.com/) · [Git](https://git-scm.com/)
 
 Open to permanent senior analytics and BI roles across Canada. The quickest way to reach me is [email](mailto:vignesh.h.haran@gmail.com) or [LinkedIn](https://www.linkedin.com/in/h-vignesh/).

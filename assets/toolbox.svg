@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="208" viewBox="0 0 960 208" role="img" aria-label="Main tools: SQL, Python, Snowflake, dbt, Tableau, DuckDB, Kestra, AWS">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="208" viewBox="0 0 960 208" role="img" aria-label="Main tools: SQL, Python, Snowflake, dbt, Tableau, Power BI, DuckDB, Kestra">
   <defs>
     <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.2" fill="#e9dfce"/></pattern>
   </defs>
@@ -31,14 +31,14 @@
   <text x="62" y="160" class="sub">dashboards</text>
   <rect x="259" y="110" width="215" height="66" rx="12" fill="#fffcf6" stroke="#e2d8c7" stroke-width="1.5"/>
   <rect x="273" y="127" width="3" height="32" rx="1.5" fill="#a5431d"/>
-  <text x="289" y="141" class="ttl">DuckDB</text>
-  <text x="289" y="160" class="sub">local runs</text>
+  <text x="289" y="141" class="ttl">Power BI</text>
+  <text x="289" y="160" class="sub">reports</text>
   <rect x="486" y="110" width="215" height="66" rx="12" fill="#fffcf6" stroke="#e2d8c7" stroke-width="1.5"/>
   <rect x="500" y="127" width="3" height="32" rx="1.5" fill="#a5431d"/>
-  <text x="516" y="141" class="ttl">Kestra</text>
-  <text x="516" y="160" class="sub">orchestration</text>
+  <text x="516" y="141" class="ttl">DuckDB</text>
+  <text x="516" y="160" class="sub">local runs</text>
   <rect x="713" y="110" width="215" height="66" rx="12" fill="#fffcf6" stroke="#e2d8c7" stroke-width="1.5"/>
   <rect x="727" y="127" width="3" height="32" rx="1.5" fill="#a5431d"/>
-  <text x="743" y="141" class="ttl">AWS</text>
-  <text x="743" y="160" class="sub">cloud</text>
+  <text x="743" y="141" class="ttl">Kestra</text>
+  <text x="743" y="160" class="sub">orchestration</text>
 </svg>
