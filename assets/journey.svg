@@ -13,7 +13,6 @@
   <rect width="960" height="230" rx="16" fill="#f1f7f5"/>
   <rect width="960" height="230" rx="16" fill="url(#dots)"/>
   <rect x=".5" y=".5" width="959" height="229" rx="15.5" fill="none" stroke="#cfe0dc"/>
-  <text x="32" y="38" class="mono" font-size="13" fill="#596d73">// career</text>
 
   <line x1="150" y1="120" x2="810" y2="120" stroke="#cfe0dc" stroke-width="4" stroke-linecap="round"/>
   <line x1="150" y1="120" x2="810" y2="120" stroke="url(#trail)" stroke-width="4" stroke-linecap="round" stroke-dasharray="660" stroke-dashoffset="660">

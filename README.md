@@ -13,9 +13,9 @@ I like taking messy data from APIs and warehouses, modeling it properly, and tur
 
 <img src="assets/journey.svg" width="100%" alt="Career: Amazon, then StackAdapt, now Instacart"/>
 
-### How my project pipelines run
+### How I work with data
 
-<img src="assets/data-flow.svg" width="100%" alt="Sources, then Python and Kestra, Snowflake, dbt, and finally Tableau, Power BI and Slack"/>
+<img src="assets/data-flow.svg" width="100%" alt="Five steps from source to report: collect, move, store, model and deliver, with the tools used at each step"/>
 
 ### Projects
 
@@ -89,21 +89,50 @@ Earlier experiments (2024–2025): [Reddit sentiment analyzer](https://github.co
 ### Toolbox
 
 <p>
-<a href="https://github.com/Vignesh-Hariharan/multi-touch-attribution"><img src="assets/tools/sql.svg" width="152" height="52" alt="SQL"/></a>
-<a href="https://www.python.org/"><img src="assets/tools/python.svg" width="152" height="52" alt="Python"/></a>
-<a href="https://www.snowflake.com/"><img src="assets/tools/snowflake.svg" width="152" height="52" alt="Snowflake"/></a>
-<a href="https://www.getdbt.com/"><img src="assets/tools/dbt.svg" width="152" height="52" alt="dbt"/></a>
-<a href="https://www.tableau.com/"><img src="assets/tools/tableau.svg" width="152" height="52" alt="Tableau"/></a>
-<a href="https://www.microsoft.com/power-platform/products/power-bi"><img src="assets/tools/power-bi.svg" width="152" height="52" alt="Power BI"/></a>
-<a href="https://duckdb.org/"><img src="assets/tools/duckdb.svg" width="152" height="52" alt="DuckDB"/></a>
-<a href="https://kestra.io/"><img src="assets/tools/kestra.svg" width="152" height="52" alt="Kestra"/></a>
-<a href="https://aws.amazon.com/"><img src="assets/tools/aws.svg" width="152" height="52" alt="AWS"/></a>
-<a href="https://aws.amazon.com/redshift/"><img src="assets/tools/redshift.svg" width="152" height="52" alt="Redshift"/></a>
-<a href="https://www.mysql.com/"><img src="assets/tools/mysql.svg" width="152" height="52" alt="MySQL"/></a>
-<a href="https://www.thoughtspot.com/"><img src="assets/tools/thoughtspot.svg" width="152" height="52" alt="ThoughtSpot"/></a>
-<a href="https://www.datadoghq.com/"><img src="assets/tools/datadog.svg" width="152" height="52" alt="Datadog"/></a>
-<a href="https://git-scm.com/"><img src="assets/tools/git.svg" width="152" height="52" alt="Git"/></a>
-<a href="https://github.com/Vignesh-Hariharan"><img src="assets/tools/github.svg" width="152" height="52" alt="GitHub"/></a>
+<b>Languages and libraries</b><br>
+<a href="https://en.wikipedia.org/wiki/SQL"><img src="assets/tools/sql.svg" width="92" height="76" alt="SQL" title="SQL"/></a>
+<a href="https://www.python.org/"><img src="assets/tools/python.svg" width="92" height="76" alt="Python" title="Python"/></a>
+<a href="https://pandas.pydata.org/"><img src="assets/tools/pandas.svg" width="92" height="76" alt="pandas" title="pandas"/></a>
+<a href="https://scikit-learn.org/"><img src="assets/tools/scikit-learn.svg" width="92" height="76" alt="scikit-learn" title="scikit-learn"/></a>
+</p>
+<p>
+<b>Warehouses and storage</b><br>
+<a href="https://www.snowflake.com/"><img src="assets/tools/snowflake.svg" width="92" height="76" alt="Snowflake" title="Snowflake"/></a>
+<a href="https://cloud.google.com/bigquery"><img src="assets/tools/bigquery.svg" width="92" height="76" alt="BigQuery" title="BigQuery"/></a>
+<a href="https://aws.amazon.com/redshift/"><img src="assets/tools/redshift.svg" width="92" height="76" alt="Redshift" title="Redshift"/></a>
+<a href="https://www.mysql.com/"><img src="assets/tools/mysql.svg" width="92" height="76" alt="MySQL" title="MySQL"/></a>
+<a href="https://duckdb.org/"><img src="assets/tools/duckdb.svg" width="92" height="76" alt="DuckDB" title="DuckDB"/></a>
+<a href="https://aws.amazon.com/s3/"><img src="assets/tools/s3.svg" width="92" height="76" alt="Amazon S3" title="Amazon S3"/></a>
+</p>
+<p>
+<b>Modeling and pipelines</b><br>
+<a href="https://www.getdbt.com/"><img src="assets/tools/dbt.svg" width="92" height="76" alt="dbt" title="dbt"/></a>
+<a href="https://kestra.io/"><img src="assets/tools/kestra.svg" width="92" height="76" alt="Kestra" title="Kestra"/></a>
+<a href="https://airflow.apache.org/"><img src="assets/tools/airflow.svg" width="92" height="76" alt="Airflow" title="Airflow"/></a>
+<a href="https://www.docker.com/"><img src="assets/tools/docker.svg" width="92" height="76" alt="Docker" title="Docker"/></a>
+<a href="https://aws.amazon.com/"><img src="assets/tools/aws.svg" width="92" height="76" alt="AWS" title="AWS"/></a>
+</p>
+<p>
+<b>Dashboards</b><br>
+<a href="https://www.tableau.com/"><img src="assets/tools/tableau.svg" width="92" height="76" alt="Tableau" title="Tableau"/></a>
+<a href="https://www.microsoft.com/power-platform/products/power-bi"><img src="assets/tools/power-bi.svg" width="92" height="76" alt="Power BI" title="Power BI"/></a>
+<a href="https://www.thoughtspot.com/"><img src="assets/tools/thoughtspot.svg" width="92" height="76" alt="ThoughtSpot" title="ThoughtSpot"/></a>
+</p>
+<p>
+<b>Monitoring and work apps</b><br>
+<a href="https://www.datadoghq.com/"><img src="assets/tools/datadog.svg" width="92" height="76" alt="Datadog" title="Datadog"/></a>
+<a href="https://www.salesforce.com/"><img src="assets/tools/salesforce.svg" width="92" height="76" alt="Salesforce" title="Salesforce"/></a>
+<a href="https://slack.com/"><img src="assets/tools/slack.svg" width="92" height="76" alt="Slack" title="Slack"/></a>
+<a href="https://asana.com/"><img src="assets/tools/asana.svg" width="92" height="76" alt="Asana" title="Asana"/></a>
+</p>
+<p>
+<b>Code and AI</b><br>
+<a href="https://git-scm.com/"><img src="assets/tools/git.svg" width="92" height="76" alt="Git" title="Git"/></a>
+<a href="https://github.com/"><img src="assets/tools/github.svg" width="92" height="76" alt="GitHub" title="GitHub"/></a>
+<a href="https://github.com/features/actions"><img src="assets/tools/github-actions.svg" width="92" height="76" alt="Actions" title="Actions"/></a>
+<a href="https://cursor.com/"><img src="assets/tools/cursor.svg" width="92" height="76" alt="Cursor" title="Cursor"/></a>
+<a href="https://ai.google.dev/"><img src="assets/tools/gemini.svg" width="92" height="76" alt="Gemini API" title="Gemini API"/></a>
+<a href="https://claude.com/product/claude-code"><img src="assets/tools/claude-code.svg" width="92" height="76" alt="Claude Code" title="Claude Code"/></a>
 </p>
 
 Open to permanent senior analytics and BI roles across Canada. The quickest way to reach me is [email](mailto:vignesh.h.haran@gmail.com) or [LinkedIn](https://www.linkedin.com/in/h-vignesh/).
