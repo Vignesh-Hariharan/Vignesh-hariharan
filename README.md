@@ -70,7 +70,7 @@ Snowflake Cortex ML with Slack alerts, and what changed once features could only
 </tr>
 </table>
 
-More analytics work: [TTC subway delays](https://github.com/Vignesh-Hariharan/ttc-service-reliability) · [Online retail RFM segmentation](https://github.com/Vignesh-Hariharan/online-retail-customer-segmentation)
+More analytics work: [TTC subway delays](https://github.com/Vignesh-Hariharan/ttc-service-reliability)
 
 Earlier experiments (2024–2025): [Reddit sentiment analyzer](https://github.com/Vignesh-Hariharan/reddit-sentiment-analyzer) · [Stock price LSTM](https://github.com/Vignesh-Hariharan/stock-market-analysis) · [NeuroBridge prototype](https://github.com/Vignesh-Hariharan/neuro-bridge-adventures)
 
@@ -85,6 +85,10 @@ Earlier experiments (2024–2025): [Reddit sentiment analyzer](https://github.co
 <img src="https://raw.githubusercontent.com/Vignesh-Hariharan/multi-touch-attribution/main/images/architecture.svg" width="100%" alt="Attribution pipeline architecture"/>
 
 </details>
+
+### Development activity
+
+<img src="assets/development-activity.svg" width="100%" alt="GitHub activity snapshot: 629 contributions in the last year, 228 commits, 48 pull requests and 14 repositories with commits in December, as of December 20, 2026."/>
 
 ### Toolbox
 
@@ -126,13 +130,10 @@ Earlier experiments (2024–2025): [Reddit sentiment analyzer](https://github.co
 <a href="https://asana.com/"><img src="assets/tools/asana.svg" width="92" height="76" alt="Asana" title="Asana"/></a>
 </p>
 <p>
-<b>Code and AI</b><br>
+<b>Version control and delivery</b><br>
 <a href="https://git-scm.com/"><img src="assets/tools/git.svg" width="92" height="76" alt="Git" title="Git"/></a>
 <a href="https://github.com/"><img src="assets/tools/github.svg" width="92" height="76" alt="GitHub" title="GitHub"/></a>
 <a href="https://github.com/features/actions"><img src="assets/tools/github-actions.svg" width="92" height="76" alt="Actions" title="Actions"/></a>
-<a href="https://cursor.com/"><img src="assets/tools/cursor.svg" width="92" height="76" alt="Cursor" title="Cursor"/></a>
-<a href="https://ai.google.dev/"><img src="assets/tools/gemini.svg" width="92" height="76" alt="Gemini API" title="Gemini API"/></a>
-<a href="https://claude.com/product/claude-code"><img src="assets/tools/claude-code.svg" width="92" height="76" alt="Claude Code" title="Claude Code"/></a>
 </p>
 
 Open to permanent senior analytics and BI roles across Canada. The quickest way to reach me is [email](mailto:vignesh.h.haran@gmail.com) or [LinkedIn](https://www.linkedin.com/in/h-vignesh/).
