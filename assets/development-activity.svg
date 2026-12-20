@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="174" viewBox="0 0 960 174" role="img" aria-label="GitHub activity snapshot as of December 20, 2026: 629 contributions in the preceding year; in December, 228 commits, 48 opened pull requests, and 14 repositories with commits.">
+  <style>
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+    .heading{font-size:14px;font-weight:600;fill:#355158}
+    .value{font-size:39px;font-weight:700;fill:#142b32;letter-spacing:-1px;font-variant-numeric:tabular-nums}
+    .label{font-size:13px;fill:#355158}
+    .note{font-size:11px;fill:#596d73}
+  </style>
+  <rect width="960" height="174" rx="12" fill="#f1f7f5"/>
+  <rect x=".5" y=".5" width="959" height="173" rx="11.5" fill="none" stroke="#cfe0dc"/>
+  <text class="heading" x="30" y="32">Development activity</text>
+  <text class="note" x="930" y="32" text-anchor="end">Snapshot · December 20, 2026</text>
+  <line x1="30" y1="47" x2="930" y2="47" stroke="#cfe0dc"/>
+  <g transform="translate(30 0)">
+    <rect x="0" y="63" width="4" height="63" rx="2" fill="#006e65"/>
+    <text class="value" x="17" y="100">629</text>
+    <text class="label" x="17" y="121">Contributions · last year</text>
+  </g>
+  <g transform="translate(255 0)">
+    <text class="value" x="0" y="100">228</text>
+    <text class="label" x="0" y="121">Commits · December</text>
+  </g>
+  <g transform="translate(480 0)">
+    <text class="value" x="0" y="100">48</text>
+    <text class="label" x="0" y="121">Pull requests · December</text>
+  </g>
+  <g transform="translate(705 0)">
+    <text class="value" x="0" y="100">14</text>
+    <text class="label" x="0" y="121">Repositories with commits</text>
+  </g>
+  <text class="note" x="30" y="151">Source: GitHub account contribution summary. Point-in-time figures, including activity visible to the account holder.</text>
+</svg>
