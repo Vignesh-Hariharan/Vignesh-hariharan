@@ -3,7 +3,7 @@
 <p>
 <a href="https://vignesh-hariharan.github.io/">Portfolio</a> ·
 <a href="https://www.linkedin.com/in/h-vignesh/">LinkedIn</a> ·
-<a href="https://public.tableau.com/views/Multi-TouchAttributionAnalysis/Multi-TouchAttributionAnalysis">Tableau Public</a> ·
+<a href="https://public.tableau.com/app/profile/vignesh.hariharan4351/vizzes">Tableau Public</a> ·
 <a href="mailto:vignesh.h.haran@gmail.com">Email</a>
 </p>
 
@@ -69,6 +69,8 @@ Snowflake Cortex ML with Slack alerts, and what changed once features could only
 <td valign="top"><a href="https://github.com/Vignesh-Hariharan/fraud-detection-pipeline"><img src="https://raw.githubusercontent.com/Vignesh-Hariharan/fraud-detection-pipeline/main/docs/images/architecture.svg" width="100%" alt="Fraud pipeline architecture"/></a></td>
 </tr>
 </table>
+
+Tableau dashboards: [Canadian retail growth & forecasting](https://public.tableau.com/app/profile/vignesh.hariharan4351/viz/CanadianRetailGrowthandForecasting2026/GrowthOutlook) · [Retail ads on Google](https://public.tableau.com/app/profile/vignesh.hariharan4351/viz/Google_Retail_Advertising_Intelligence/Thestory) · [ASOS A/B test analysis](https://public.tableau.com/app/profile/vignesh.hariharan4351/viz/ASOS_Experimentation_Decision_Intelligence/Thefinding)
 
 More analytics work: [TTC subway delays](https://github.com/Vignesh-Hariharan/ttc-service-reliability)
 
